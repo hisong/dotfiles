@@ -2,10 +2,20 @@ return {
     -- Japanese input (SKK)
     {
         'vim-skk/skkeleton',
+--        commit = '500534008e4f16578c8a08bd4571abd747130ba6',
         dependencies = {
             'vim-denops/denops.vim',
         },
         config = function()
+            -- 逆引き辞書を初期化する
+            vim.fn['skkeleton#notation#normalize']('<Esc>')
+
+            -- Escの正規化結果を補正する
+            local key = 'skkeleton#notation#key_to_notation'
+            local notation = vim.g[key]
+            notation[string.char(27)] = '<esc>'
+            vim.g[key] = notation
+
             vim.fn['skkeleton#config']({
                 completionRankFile = vim.fn.expand('~/.config/skk/my_rank.json'),
                 databasePath = vim.fn.expand('~/.config/skk/my_denokv'),
