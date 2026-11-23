@@ -33,7 +33,7 @@ vim.opt.helplang = 'ja,en'
 
 -- edit
 vim.opt.autoindent = true
-vim.opt.smartindent = true
+vim.opt.smartindent = false
 vim.opt.showmatch = true
 vim.opt.matchpairs:append({'（:）', '「:」', '『:』', '【:】', '［:］', '＜:＞'})
 vim.opt.startofline = true
