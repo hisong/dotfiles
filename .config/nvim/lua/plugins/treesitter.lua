@@ -20,6 +20,11 @@ return {
                 'markdown',
                 'markdown_inline',
                 'bash',
+                'astro',
+                'html',
+                'css',
+                'javascript',
+                'typescript',
             })
 
             -- main ブランチは highlight/indent モジュールを持たないため、
@@ -34,6 +39,11 @@ return {
                     'sh',
                     'bash',
                     'query',
+                    'astro',
+                    'html',
+                    'css',
+                    'javascript',
+                    'typescript',
                 },
                 callback = function()
                     -- シンタックスハイライト
