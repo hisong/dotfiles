@@ -4,8 +4,16 @@ local config = wezterm.config_builder()
 config.default_prog = { '/usr/bin/bash' }
 config.initial_cols = 120
 config.initial_rows = 30
-config.font = wezterm.font('Moralerspace Neon HWJPDOC')
+config.font = wezterm.font('Hgnf')
 config.font_size = 14.0
 config.window_background_opacity = 0.70
 
+-- tab bar
+config.use_fancy_tab_bar = false
+config.tab_bar_at_bottom = true
+config.tab_max_width = 100
+
+config.custom_block_glyphs = false
+
 return config
+
