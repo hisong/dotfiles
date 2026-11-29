@@ -26,7 +26,11 @@ return {
                 },
                 lualine_x = { 'encoding', 'fileformat', 'filetype' },
                 lualine_y = { 'progress' },
-                lualine_z = { 'location' },
+                lualine_z = {
+                    function()
+                        return string.format('%d:%d-%d', vim.fn.line('.'), vim.fn.charcol('.'), vim.fn.virtcol('.'))
+                    end,
+                },
             },
         },
     },
