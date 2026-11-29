@@ -87,3 +87,10 @@ vim.opt.undodir = vim.fn.expand('~/.config/nvim/undo')
 
 -- ambiguous
 vim.opt.ambiwidth = 'double'
+
+-- filetype
+vim.filetype.add({
+    extension = {
+        asm = "nasm",
+    },
+})

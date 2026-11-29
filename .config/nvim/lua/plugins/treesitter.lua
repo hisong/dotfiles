@@ -25,6 +25,7 @@ return {
                 'css',
                 'javascript',
                 'typescript',
+                'nasm',
             })
 
             -- main ブランチは highlight/indent モジュールを持たないため、
@@ -44,6 +45,7 @@ return {
                     'css',
                     'javascript',
                     'typescript',
+                    'nasm',
                 },
                 callback = function()
                     -- シンタックスハイライト
