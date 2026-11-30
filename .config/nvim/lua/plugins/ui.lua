@@ -43,11 +43,13 @@ return {
         opts = {
             options = {
                 mode = 'buffers',
-                separator_style = 'slant',
+                separator_style = 'thick',
                 diagnostics = 'nvim_lsp',
                 show_buffer_close_icons = true,
                 show_close_icon = false,
                 always_show_bufferline = true,
+                tab_size = 12,
+                enforce_regular_tabs = true,
             },
         },
     },
