@@ -1,3 +1,0 @@
-[submodule ".zsh.d/functions/zsh-completions"]
-	path = .zsh.d/functions/zsh-completions
-	url = https://github.com/zsh-users/zsh-completions.git
