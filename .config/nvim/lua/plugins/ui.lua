@@ -42,14 +42,13 @@ return {
         dependencies = { 'nvim-tree/nvim-web-devicons' },
         opts = {
             options = {
-                mode = 'buffers',
-                separator_style = 'thick',
+                mode = 'tabs',
+                separator_style = 'thin',
+                max_name_length = 60,
                 diagnostics = 'nvim_lsp',
-                show_buffer_close_icons = true,
+                show_buffer_close_icons = false,
                 show_close_icon = false,
                 always_show_bufferline = true,
-                tab_size = 12,
-                enforce_regular_tabs = true,
             },
         },
     },
