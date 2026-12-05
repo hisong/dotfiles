@@ -1,0 +1,13 @@
+backup/
+swp/
+undo/
+lazy-lock.json
+*~
+*.swp
+*.swo
+*.swn
+*.un~
+.netrwhist
+.DS_Store
+Thumbs.db
+
