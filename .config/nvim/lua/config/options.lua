@@ -87,6 +87,7 @@ vim.opt.undodir = vim.fn.expand('~/.config/nvim/undo')
 
 -- ambiguous
 vim.opt.ambiwidth = 'double'
+vim.env.RUNEWIDTH_EASTASIAN = '1'
 
 -- filetype
 vim.filetype.add({
