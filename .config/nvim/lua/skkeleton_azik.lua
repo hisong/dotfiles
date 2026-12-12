@@ -369,4 +369,3 @@ vim.fn['skkeleton#register_kanatable']('rom', {
     ['pyw'] = {'ぴぇい', ''},
     ['pyp'] = {'ぴょう', ''},
 })
-

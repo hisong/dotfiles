@@ -2,7 +2,6 @@ return {
     -- Japanese input (SKK)
     {
         'vim-skk/skkeleton',
---        commit = '500534008e4f16578c8a08bd4571abd747130ba6',
         dependencies = {
             'vim-denops/denops.vim',
         },
