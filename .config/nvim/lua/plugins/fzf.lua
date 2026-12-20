@@ -38,6 +38,9 @@ return {
         opts = {
             winopts = {
                 border = "rounded",
+                preview = {
+                    border = "rounded",
+                },
             },
         },
     },
