@@ -15,5 +15,28 @@ config.tab_max_width = 100
 
 config.custom_block_glyphs = false
 
-return config
+-- keybindings
+config.keys = {
+    {
+        key = '-',
+        mods = 'CTRL',
+        action = wezterm.action.DisableDefaultAssignment,
+    },
+    {
+        key = '=',
+        mods = 'CTRL',
+        action = wezterm.action.DisableDefaultAssignment,
+    },
+    {
+        key = '+',
+        mods = 'CTRL',
+        action = wezterm.action.DisableDefaultAssignment,
+    },
+    {
+        key = '0',
+        mods = 'CTRL',
+        action = wezterm.action.DisableDefaultAssignment,
+    },
+}
 
+return config
