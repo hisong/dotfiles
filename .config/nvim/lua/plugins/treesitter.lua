@@ -13,20 +13,23 @@ return {
 
             -- 使うパーサをインストール（未導入分のみ取得）
             require('nvim-treesitter').install({
+                'astro',
+                'bash',
+                'css',
+                'go',
+                'html',
+                'javascript',
                 'lua',
-                'vim',
-                'vimdoc',
-                'query',
                 'markdown',
                 'markdown_inline',
-                'bash',
-                'astro',
-                'html',
-                'css',
-                'javascript',
-                'typescript',
                 'nasm',
+                'query',
                 'scheme',
+                'toml',
+                'typescript',
+                'vim',
+                'vimdoc',
+                'yaml',
             })
 
             -- main ブランチは highlight/indent モジュールを持たないため、
